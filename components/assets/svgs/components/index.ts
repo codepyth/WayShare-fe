@@ -1,5 +1,6 @@
 export { AlertTriangleIcon } from "./alert-triangle-icon";
 export { CheckIcon } from "./check-icon";
+export { ChevronDownIcon } from "./chevron-down-icon";
 export { EyeIcon } from "./eye-icon";
 export { EyeOffIcon } from "./eye-off-icon";
 export { InfoIcon } from "./info-icon";

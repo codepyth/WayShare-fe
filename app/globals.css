@@ -36,6 +36,7 @@
   --btn-fg: #ffffff;
 
   --go: #0b6e4f;
+  --go-fg: #ffffff;
   --go-fill: #e6f4ee;
   --go-line: #bfe0d2;
   --hold: #9a5b00;
@@ -82,6 +83,7 @@
     --btn-fg: #0a1526;
 
     --go: #5fbf95;
+    --go-fg: #0a1526;
     --go-fill: #12271f;
     --go-line: #274a3b;
     --hold: #dfa84f;
@@ -132,6 +134,7 @@
   --color-btn-fg: var(--btn-fg);
 
   --color-go: var(--go);
+  --color-go-fg: var(--go-fg);
   --color-go-fill: var(--go-fill);
   --color-go-line: var(--go-line);
   --color-hold: var(--hold);
